@@ -2,7 +2,7 @@ import React from 'react';
 import { brands } from '../data/products.js';
 
 const BrandLogoMap = {
-  apple:   () => <div className="brand-logo-placeholder" style={{ fontSize: '9px' }}>🍎<br />Apple</div>,
+  apple:   () => <div className="brand-logo-placeholder" style={{ fontSize: '9px' }}><br />Apple</div>,
   xiaomi:  () => <div className="brand-logo-placeholder" style={{ background: '#f5f5f5', fontSize: '16px', fontWeight: '900', color: '#f5a623', fontFamily: 'serif' }}>mi</div>,
   vivo:    () => <div className="brand-logo-placeholder" style={{ background: '#f5f5f5', fontSize: '11px', fontWeight: '700', color: '#3a5aff' }}>vivo</div>,
   iqoo:    () => <div className="brand-logo-placeholder" style={{ background: '#1a1a2e', fontSize: '10px', fontWeight: '700', color: 'white' }}>iQOO</div>,

@@ -1,6 +1,6 @@
 // 品牌数据
 export const brands = [
-  { id: 'apple', name: 'Apple', logo: 'https://img12.360buyimg.com/ling/jfs/t1/405292/9/15078/20888/69bcec6eFfc11cbeb/027642e2d0165704.png.webp' },
+  { id: 'apple', name: 'Apple', logo: 'https://m11.360buyimg.com/babel/s150x150_jfs/t1/382824/23/4034/2529/694a0499Fdc6f5ab4/0153078078288c38.jpg.avif' },
   { id: 'xiaomi', name: '小米', logo: 'https://img30.360buyimg.com/ling/jfs/t1/407148/32/1964/270257/69bd1d61Ff6b40b32/027632f2f37b01f5.png.webp' },
   { id: 'vivo', name: 'vivo', logo: 'https://img13.360buyimg.com/ling/jfs/t1/403988/6/21462/72616/69bcec47Fa9b16a9f/9a7c6a5d5d4f5e3d.png.webp' },
   { id: 'iqoo', name: 'iQOO', logo: 'https://img12.360buyimg.com/ling/jfs/t1/390561/12/22175/206025/69bcec47F2c8a7c5e/6b4e5d3c2a1f0e7d.png.webp' },
@@ -33,7 +33,7 @@ export const brandFilters = [
   { id: 'oneplus', name: '一加' },
 ];
 
-// 商品数据（超值补贴区）
+// 商品数据
 export const products = [
   // Apple
   {
