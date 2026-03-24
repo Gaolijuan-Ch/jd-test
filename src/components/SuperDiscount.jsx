@@ -14,7 +14,7 @@ const SuperDiscount = () => {
   const [selectedTabs, setSelectedTabs] = useState(['national']);
   const [activeBrand, setActiveBrand] = useState(null);
 
-  const comboKey      = getComboKey(selectedTabs);
+  const comboKey = getComboKey(selectedTabs);
   const currentBrands = TAB_BRAND_MAP[comboKey] || TAB_BRAND_MAP['all'];
 
   // activeBrand === null → 展示当前 combo 下所有品牌商品（汇总）
@@ -82,20 +82,25 @@ const SuperDiscount = () => {
             <h3>补贴专区</h3>
           </div>
           <div className="national-tag">
-            * <span style={{ color: selectedTabs.includes('national') ? '#00a650' : '#e4393c' }}>{tagLabel}</span>
+            * <span>{tagLabel}</span>
           </div>
         </div>
 
         {/* Tab 筛选栏 */}
         <div className="subsidy-tabs">
-          <button className={getTabClass('national')} onClick={() => handleTabToggle('national')}>国家补贴</button>
-          <button className={getTabClass('jd')}       onClick={() => handleTabToggle('jd')}>京补合约</button>
-          {/* 以旧换新：仅此 tab 有可叠加国补 badge */}
-          <div style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center' }}>
-            <span className="stackable-badge">可叠加国补</span>
+          <div className="subsidy-tab-wrap">
+            <button className={getTabClass('national')} onClick={() => handleTabToggle('national')}>国家补贴</button>
+          </div>
+          <div className="subsidy-tab-wrap">
+            <button className={getTabClass('jd')} onClick={() => handleTabToggle('jd')}>京补合约</button>
+          </div>
+          <div className="subsidy-tab-wrap tradein-wrap">
+            <span className="van-badge">可叠加国补</span>
             <button className={getTabClass('tradein')} onClick={() => handleTabToggle('tradein')}>以旧换新</button>
           </div>
-          <button className={getTabClass('billion')}  onClick={() => handleTabToggle('billion')}>百亿补贴</button>
+          <div className="subsidy-tab-wrap">
+            <button className={getTabClass('billion')} onClick={() => handleTabToggle('billion')}>百亿补贴</button>
+          </div>
         </div>
       </div>
 
@@ -141,7 +146,7 @@ const SuperDiscount = () => {
             ))
           ) : (
             <div className="no-products">
-              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" /></svg>
               <span>暂无符合条件的商品</span>
             </div>
           )}

@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import './index.css';
-import Header        from './components/Header.jsx';
-import SearchBar     from './components/SearchBar.jsx';
-import Banner        from './components/Banner.jsx';
-import HotTopics     from './components/HotTopics.jsx';
-import BrandGrid     from './components/BrandGrid.jsx';
-import NewProducts   from './components/NewProducts.jsx';
+import Header from './components/Header.jsx';
+import SearchBar from './components/SearchBar.jsx';
+import Banner from './components/Banner.jsx';
+import HotTopics from './components/HotTopics.jsx';
+import BrandGrid from './components/BrandGrid.jsx';
+import NewProducts from './components/NewProducts.jsx';
 import SuperDiscount from './components/SuperDiscount.jsx';
 
 export default function App() {

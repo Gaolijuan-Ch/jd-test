@@ -191,7 +191,7 @@ body {
   position: absolute;
   top: 12px;
   right: 12px;
-  background: rgba(255,255,255,0.85);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(4px);
   border-radius: 6px;
   padding: 4px 8px;
@@ -261,10 +261,22 @@ body {
   min-width: 18px;
 }
 
-.topic-rank.rank-1 { color: var(--jd-red); }
-.topic-rank.rank-2 { color: #ff6a00; }
-.topic-rank.rank-3 { color: var(--jd-yellow); }
-.topic-rank.rank-4, .topic-rank.rank-5 { color: var(--text-mid); }
+.topic-rank.rank-1 {
+  color: var(--jd-red);
+}
+
+.topic-rank.rank-2 {
+  color: #ff6a00;
+}
+
+.topic-rank.rank-3 {
+  color: var(--jd-yellow);
+}
+
+.topic-rank.rank-4,
+.topic-rank.rank-5 {
+  color: var(--text-mid);
+}
 
 .topic-title {
   font-size: 13px;
@@ -476,7 +488,7 @@ body {
   width: 120px;
   height: 120px;
   border-radius: 12px;
-  background: rgba(255,255,255,0.3);
+  background: rgba(255, 255, 255, 0.3);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -596,17 +608,53 @@ body {
   display: none;
 }
 
+.subsidy-tab-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 75px;
+  max-width: 100px;
+}
+
 .subsidy-tab {
-  flex-shrink: 0;
-  padding: 6px 14px;
-  border-radius: 16px;
+  width: 100%;
+  height: 40px;
+  padding: 0 10px;
+  border-radius: 20px;
   font-size: 13px;
   cursor: pointer;
   border: 1px solid;
   transition: all 0.2s;
-  font-weight: 500;
+  font-weight: 600;
   white-space: nowrap;
-  line-height: 1.4;
+  line-height: 40px;
+  display: inline-block;
+  text-align: center;
+}
+
+.tradein-wrap .van-badge {
+  position: absolute;
+  top: -8px;
+  right: 2px;
+  transform: translateY(-50%);
+}
+
+.van-badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  background: #f5a623;
+  padding: 2px 6px;
+  border-radius: 999px;
+  display: inline-block;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.subsidy-tab:focus,
+.subsidy-tab:hover {
+  transform: translateY(-1px);
+  opacity: .96;
 }
 
 /* 国家补贴 active = green */
@@ -632,7 +680,7 @@ body {
   border-color: #ffb3b4;
 }
 
-/* 可叠加国补 badge - only on the 以旧换新 wrapper div */
+/* 可叠加国补  */
 .stackable-badge {
   font-size: 9px;
   background: var(--jd-yellow);
@@ -865,12 +913,21 @@ body {
 }
 
 /* ===== Emoji placeholders for brand logos ===== */
-.brand-logo-apple { content: ''; }
+.brand-logo-apple {
+  content: '';
+}
 
 /* ===== SCROLL TO TOP ===== */
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .section-fadein {
@@ -878,8 +935,15 @@ body {
 }
 
 @keyframes slideIn {
-  from { opacity: 0; transform: translateX(8px); }
-  to { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 .product-card {
