@@ -95,7 +95,7 @@ const SuperDiscount = () => {
             <button className={getTabClass('jd')} onClick={() => handleTabToggle('jd')}>京补合约</button>
           </div>
           <div className="subsidy-tab-wrap tradein-wrap">
-            <span className="van-badge">可叠加国补</span>
+           
             <button className={getTabClass('tradein')} onClick={() => handleTabToggle('tradein')}>以旧换新</button>
           </div>
           <div className="subsidy-tab-wrap">

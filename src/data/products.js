@@ -228,11 +228,11 @@ export const products = [
 
 // 今日热点
 export const hotTopics = [
-  { id: 1, rank: 1, title: '大内存手机直降', tag: '热', tagColor: '#e4393c' },
-  { id: 2, rank: 2, title: '华为畅享 90 Pro…', tag: '新', tagColor: '#00a650' },
-  { id: 3, rank: 3, title: '一加 15T新品上市', tag: '新', tagColor: '#00a650' },
-  { id: 4, rank: 4, title: '苹果17送电池保', tag: null, tagColor: null },
-  { id: 5, rank: 5, title: 'iPhone Fold预计…', tag: '热', tagColor: '#e4393c' },
+  { id: 1, rank: 1, title: '大内存手机直降' },
+  { id: 2, rank: 2, title: '华为畅享 90 Pro…' },
+  { id: 3, rank: 3, title: '一加 15T新品上市' },
+  { id: 4, rank: 4, title: '苹果17送电池保' },
+  { id: 5, rank: 5, title: 'iPhone Fold预计…' },
 ];
 
 // 新品速递

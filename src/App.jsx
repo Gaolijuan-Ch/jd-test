@@ -21,7 +21,7 @@ export default function App() {
     <div>
       <Header />
       <SearchBar value={searchKeyword} onChange={setSearchKeyword} />
-      <Banner />
+      
       <HotTopics />
       <BrandGrid onBrandClick={handleBrandClick} />
       <NewProducts />
