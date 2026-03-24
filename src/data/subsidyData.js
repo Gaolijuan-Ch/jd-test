@@ -21,7 +21,7 @@ export const TAB_LABEL_MAP = {
 export const PRODUCTS_DB = {
   // 国家补贴
   'national|Apple': [
-    { id: 'n_a1', name: '（A3288）256GB 黑色 支持移动联通电信5G', price: 5999, tags: ['国家补贴'], isOfficial: true,  img:'' },
+    { id: 'n_a1', name: '（A3288）256GB 黑色 支持移动联通电信5G', price: 5999, tags: ['国家补贴'], isOfficial: true,  emoji: '📱' },
     { id: 'n_a2', name: '256GB 白色 支持移动联通电信5G iPhone 17', price: 5999, tags: ['国家补贴'], isOfficial: true, emoji: '📱' },
     { id: 'n_a3', name: '（A3635）256GB 黑色 iPhone 17e', price: 4499, tags: ['国家补贴'], isOfficial: true, emoji: '📱' },
   ],
